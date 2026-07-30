@@ -1,0 +1,20 @@
+# BistroConcurrent Inventory File
+# Format:
+# <IngredientName> | <Quantity> | <Unit> | <ExpirationDate (YYYY-MM-DD)> | <StorageType (FREEZER/FRIDGE/PANTRY)>
+
+Beef Tenderloin | 1000 | g | 2026-07-10 | FRIDGE
+Mushroom Duxelles | 500 | g | 2026-07-08 | FRIDGE
+Puff Pastry | 5 | sheets | 2026-07-20 | FREEZER
+Egg | 12 | units | 2026-07-15 | FRIDGE
+Romaine Lettuce | 600 | g | 2026-07-06 | FRIDGE
+Caesar Dressing | 300 | ml | 2026-08-01 | FRIDGE
+Croutons | 200 | g | 2026-10-01 | PANTRY
+Parmesan Cheese | 150 | g | 2026-07-25 | FRIDGE
+Dark Chocolate | 800 | g | 2026-12-31 | PANTRY
+Butter | 500 | g | 2026-07-12 | FRIDGE
+Sugar | 1000 | g | 2027-01-01 | PANTRY
+Salmon Fillet | 800 | g | 2026-07-08 | FRIDGE
+Lemon | 4 | units | 2026-07-10 | FRIDGE
+Asparagus | 400 | g | 2026-07-05 | FRIDGE
+# Pre-expired ingredient to demonstrate the auto-discard background thread:
+Milk | 2000 | ml | 2026-07-01 | FRIDGE

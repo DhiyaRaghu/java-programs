@@ -1,0 +1,34 @@
+====================================================
+         BISTRO CONCURRENT - SERVICE REPORT         
+====================================================
+Generated At: 2026-07-08 10:51:44
+
+--- STATISTICS ---
+Total Orders:       0
+Successful Orders:  0
+Failed Orders:      0
+Success Rate:       0.00%
+
+--- DISHES SERVED ---
+None
+
+--- WASTED INGREDIENTS ---
+- Asparagus: 400.0
+- Milk: 2000.0
+- Romaine Lettuce: 600.0
+
+--- REMAINING PANTRY STOCK ---
+- Beef Tenderloin: 1000.0
+- Butter: 500.0
+- Caesar Dressing: 300.0
+- Croutons: 200.0
+- Dark Chocolate: 800.0
+- Egg: 12.0
+- Lemon: 4.0
+- Mushroom Duxelles: 500.0
+- Parmesan Cheese: 150.0
+- Puff Pastry: 5.0
+- Salmon Fillet: 800.0
+- Sugar: 1000.0
+
+====================================================

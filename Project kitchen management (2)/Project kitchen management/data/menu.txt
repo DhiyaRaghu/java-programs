@@ -1,0 +1,30 @@
+# BistroConcurrent Menu File
+# Format:
+# DISH: <Name> | prepTimeSeconds: <seconds>
+# REQUIRE: <IngredientName> | <QuantityRequired>
+# Use '---' to separate dishes.
+
+DISH: Beef Wellington | prepTimeSeconds: 6
+REQUIRE: Beef Tenderloin | 250
+REQUIRE: Mushroom Duxelles | 100
+REQUIRE: Puff Pastry | 1
+REQUIRE: Egg | 1
+---
+DISH: Caesar Salad | prepTimeSeconds: 2
+REQUIRE: Romaine Lettuce | 150
+REQUIRE: Caesar Dressing | 50
+REQUIRE: Croutons | 30
+REQUIRE: Parmesan Cheese | 20
+---
+DISH: Chocolate Souffle | prepTimeSeconds: 5
+REQUIRE: Dark Chocolate | 100
+REQUIRE: Butter | 50
+REQUIRE: Egg | 2
+REQUIRE: Sugar | 30
+---
+DISH: Grilled Salmon | prepTimeSeconds: 4
+REQUIRE: Salmon Fillet | 200
+REQUIRE: Lemon | 0.5
+REQUIRE: Butter | 15
+REQUIRE: Asparagus | 100
+---
